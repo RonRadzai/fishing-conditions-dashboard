@@ -3,171 +3,39 @@
   "location": "WhitethorneLaunch",
   "sourceUrl": "https://www.aep.com/recreation/hydro/whitethornelaunch/",
   "sourceEndpoint": "https://aepcom-api.aep.com/api/hydro/forecast?location=WhitethorneLaunch",
-  "generatedAt": "2026-12-05T00:41:36Z",
-  "lastUpdated": "2026-12-04T19:30:00",
-  "currentDateTime": 1796431296063,
+  "generatedAt": "2026-12-05T08:49:50Z",
+  "lastUpdated": "2026-12-05T03:45:00",
+  "currentDateTime": 1796460590888,
   "waterReleasedHoursOffset": 8,
-  "currentFlowCfs": 1964,
+  "currentFlowCfs": 1868,
   "forecastCheckpoints": [
     {
       "label": "Now",
-      "timestamp": 1796431296063,
-      "flowCfs": 1964
+      "timestamp": 1796460590888,
+      "flowCfs": 1868
     },
     {
       "label": "+1h",
-      "timestamp": 1796435100000,
-      "flowCfs": 1969
+      "timestamp": 1796463900000,
+      "flowCfs": 1854
     },
     {
       "label": "+2h",
-      "timestamp": 1796438700000,
-      "flowCfs": 1951
+      "timestamp": 1796467500000,
+      "flowCfs": 1866
     },
     {
       "label": "+4h",
-      "timestamp": 1796445900000,
-      "flowCfs": 3932
+      "timestamp": 1796474700000,
+      "flowCfs": 1791
     },
     {
       "label": "+8h",
-      "timestamp": 1796459400000,
-      "flowCfs": 1920
+      "timestamp": 1796489100000,
+      "flowCfs": 1910
     }
   ],
   "forecastPoints": [
-    {
-      "timestamp": 1796373000000,
-      "flowCfs": 1939
-    },
-    {
-      "timestamp": 1796373900000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796374800000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796375700000,
-      "flowCfs": 1941
-    },
-    {
-      "timestamp": 1796376600000,
-      "flowCfs": 1934
-    },
-    {
-      "timestamp": 1796377500000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796378400000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796379300000,
-      "flowCfs": 1934
-    },
-    {
-      "timestamp": 1796380200000,
-      "flowCfs": 1928
-    },
-    {
-      "timestamp": 1796381100000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796382000000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796382900000,
-      "flowCfs": 1937
-    },
-    {
-      "timestamp": 1796383800000,
-      "flowCfs": 1941
-    },
-    {
-      "timestamp": 1796384700000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796385600000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796386500000,
-      "flowCfs": 1938
-    },
-    {
-      "timestamp": 1796387400000,
-      "flowCfs": 1936
-    },
-    {
-      "timestamp": 1796388300000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796389200000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796390100000,
-      "flowCfs": 1942
-    },
-    {
-      "timestamp": 1796391000000,
-      "flowCfs": 1927
-    },
-    {
-      "timestamp": 1796391900000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796392800000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796393700000,
-      "flowCfs": 1951
-    },
-    {
-      "timestamp": 1796394600000,
-      "flowCfs": 1936
-    },
-    {
-      "timestamp": 1796395500000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796396400000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796397300000,
-      "flowCfs": 1942
-    },
-    {
-      "timestamp": 1796398200000,
-      "flowCfs": 1928
-    },
-    {
-      "timestamp": 1796399100000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796400000000,
-      "flowCfs": 10
-    },
-    {
-      "timestamp": 1796400900000,
-      "flowCfs": 1966
-    },
-    {
-      "timestamp": 1796401800000,
-      "flowCfs": 1954
-    },
     {
       "timestamp": 1796402700000,
       "flowCfs": 1773
@@ -423,6 +291,138 @@
     {
       "timestamp": 1796459400000,
       "flowCfs": 1920
+    },
+    {
+      "timestamp": 1796460300000,
+      "flowCfs": 1855
+    },
+    {
+      "timestamp": 1796461200000,
+      "flowCfs": 1894
+    },
+    {
+      "timestamp": 1796462100000,
+      "flowCfs": 3847
+    },
+    {
+      "timestamp": 1796463000000,
+      "flowCfs": 1841
+    },
+    {
+      "timestamp": 1796463900000,
+      "flowCfs": 1854
+    },
+    {
+      "timestamp": 1796464800000,
+      "flowCfs": 1912
+    },
+    {
+      "timestamp": 1796465700000,
+      "flowCfs": 3810
+    },
+    {
+      "timestamp": 1796466600000,
+      "flowCfs": 1866
+    },
+    {
+      "timestamp": 1796467500000,
+      "flowCfs": 1866
+    },
+    {
+      "timestamp": 1796468400000,
+      "flowCfs": 1854
+    },
+    {
+      "timestamp": 1796469300000,
+      "flowCfs": 3805
+    },
+    {
+      "timestamp": 1796470200000,
+      "flowCfs": 1863
+    },
+    {
+      "timestamp": 1796471100000,
+      "flowCfs": 1908
+    },
+    {
+      "timestamp": 1796472000000,
+      "flowCfs": 1839
+    },
+    {
+      "timestamp": 1796472900000,
+      "flowCfs": 4005
+    },
+    {
+      "timestamp": 1796473800000,
+      "flowCfs": 1975
+    },
+    {
+      "timestamp": 1796474700000,
+      "flowCfs": 1791
+    },
+    {
+      "timestamp": 1796475600000,
+      "flowCfs": 1768
+    },
+    {
+      "timestamp": 1796476500000,
+      "flowCfs": 4189
+    },
+    {
+      "timestamp": 1796477400000,
+      "flowCfs": 1867
+    },
+    {
+      "timestamp": 1796478300000,
+      "flowCfs": 1865
+    },
+    {
+      "timestamp": 1796479200000,
+      "flowCfs": 1850
+    },
+    {
+      "timestamp": 1796480100000,
+      "flowCfs": 3842
+    },
+    {
+      "timestamp": 1796481000000,
+      "flowCfs": 1774
+    },
+    {
+      "timestamp": 1796481900000,
+      "flowCfs": 1916
+    },
+    {
+      "timestamp": 1796482800000,
+      "flowCfs": 1933
+    },
+    {
+      "timestamp": 1796483700000,
+      "flowCfs": 3836
+    },
+    {
+      "timestamp": 1796484600000,
+      "flowCfs": 1792
+    },
+    {
+      "timestamp": 1796485500000,
+      "flowCfs": 1875
+    },
+    {
+      "timestamp": 1796486400000,
+      "flowCfs": 1846
+    },
+    {
+      "timestamp": 1796487300000,
+      "flowCfs": 3941
+    },
+    {
+      "timestamp": 1796488200000,
+      "flowCfs": 1826
+    },
+    {
+      "timestamp": 1796489100000,
+      "flowCfs": 1910
     }
   ]
 }
