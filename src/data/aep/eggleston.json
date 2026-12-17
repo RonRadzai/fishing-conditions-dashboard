@@ -3,103 +3,39 @@
   "location": "Eggleston",
   "sourceUrl": "https://www.aep.com/recreation/hydro/eggleston/",
   "sourceEndpoint": "https://aepcom-api.aep.com/api/hydro/forecast?location=Eggleston",
-  "generatedAt": "2026-12-17T17:18:33Z",
-  "lastUpdated": "2026-12-17T12:15:00",
-  "currentDateTime": 1797527757360,
+  "generatedAt": "2026-12-17T21:26:50Z",
+  "lastUpdated": "2026-12-17T16:15:00",
+  "currentDateTime": 1797542810223,
   "waterReleasedHoursOffset": 12,
-  "currentFlowCfs": 6951,
+  "currentFlowCfs": 5972,
   "forecastCheckpoints": [
     {
       "label": "Now",
-      "timestamp": 1797527757360,
-      "flowCfs": 6951
+      "timestamp": 1797542810223,
+      "flowCfs": 5972
     },
     {
       "label": "+1h",
-      "timestamp": 1797531300000,
-      "flowCfs": 6889
+      "timestamp": 1797546600000,
+      "flowCfs": 5964
     },
     {
       "label": "+2h",
-      "timestamp": 1797534900000,
-      "flowCfs": 5966
+      "timestamp": 1797550200000,
+      "flowCfs": 5984
     },
     {
       "label": "+4h",
-      "timestamp": 1797542100000,
-      "flowCfs": 5976
+      "timestamp": 1797557400000,
+      "flowCfs": 5979
     },
     {
       "label": "+8h",
-      "timestamp": 1797556500000,
-      "flowCfs": 5967
+      "timestamp": 1797571800000,
+      "flowCfs": 5750
     }
   ],
   "forecastPoints": [
-    {
-      "timestamp": 1797484500000,
-      "flowCfs": 8573
-    },
-    {
-      "timestamp": 1797485400000,
-      "flowCfs": 8550
-    },
-    {
-      "timestamp": 1797486300000,
-      "flowCfs": 8540
-    },
-    {
-      "timestamp": 1797487200000,
-      "flowCfs": 8552
-    },
-    {
-      "timestamp": 1797488100000,
-      "flowCfs": 8554
-    },
-    {
-      "timestamp": 1797489000000,
-      "flowCfs": 8539
-    },
-    {
-      "timestamp": 1797489900000,
-      "flowCfs": 8530
-    },
-    {
-      "timestamp": 1797490800000,
-      "flowCfs": 8512
-    },
-    {
-      "timestamp": 1797491700000,
-      "flowCfs": 8519
-    },
-    {
-      "timestamp": 1797492600000,
-      "flowCfs": 8525
-    },
-    {
-      "timestamp": 1797493500000,
-      "flowCfs": 8499
-    },
-    {
-      "timestamp": 1797494400000,
-      "flowCfs": 8506
-    },
-    {
-      "timestamp": 1797495300000,
-      "flowCfs": 8515
-    },
-    {
-      "timestamp": 1797496200000,
-      "flowCfs": 8511
-    },
-    {
-      "timestamp": 1797497100000,
-      "flowCfs": 8990
-    },
-    {
-      "timestamp": 1797498000000,
-      "flowCfs": 9080
-    },
     {
       "timestamp": 1797498900000,
       "flowCfs": 7720
@@ -423,6 +359,70 @@
     {
       "timestamp": 1797570900000,
       "flowCfs": 5860
+    },
+    {
+      "timestamp": 1797571800000,
+      "flowCfs": 5750
+    },
+    {
+      "timestamp": 1797572700000,
+      "flowCfs": 5861
+    },
+    {
+      "timestamp": 1797573600000,
+      "flowCfs": 5809
+    },
+    {
+      "timestamp": 1797574500000,
+      "flowCfs": 5885
+    },
+    {
+      "timestamp": 1797575400000,
+      "flowCfs": 6200
+    },
+    {
+      "timestamp": 1797576300000,
+      "flowCfs": 5669
+    },
+    {
+      "timestamp": 1797577200000,
+      "flowCfs": 5755
+    },
+    {
+      "timestamp": 1797578100000,
+      "flowCfs": 5674
+    },
+    {
+      "timestamp": 1797579000000,
+      "flowCfs": 5812
+    },
+    {
+      "timestamp": 1797579900000,
+      "flowCfs": 5745
+    },
+    {
+      "timestamp": 1797580800000,
+      "flowCfs": 5856
+    },
+    {
+      "timestamp": 1797581700000,
+      "flowCfs": 5691
+    },
+    {
+      "timestamp": 1797582600000,
+      "flowCfs": 5694
+    },
+    {
+      "timestamp": 1797583500000,
+      "flowCfs": 5732
+    },
+    {
+      "timestamp": 1797584400000,
+      "flowCfs": 5721
+    },
+    {
+      "timestamp": 1797585300000,
+      "flowCfs": 5695
     }
   ]
 }
