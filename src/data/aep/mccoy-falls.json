@@ -3,91 +3,39 @@
   "location": "McCoyFalls",
   "sourceUrl": "https://www.aep.com/recreation/hydro/mccoyfalls/",
   "sourceEndpoint": "https://aepcom-api.aep.com/api/hydro/forecast?location=McCoyFalls",
-  "generatedAt": "2026-12-19T17:30:57Z",
-  "lastUpdated": "2026-12-19T12:30:00",
-  "currentDateTime": 1797701457822,
+  "generatedAt": "2026-12-19T20:56:20Z",
+  "lastUpdated": "2026-12-19T15:45:00",
+  "currentDateTime": 1797713780370,
   "waterReleasedHoursOffset": 11,
-  "currentFlowCfs": 3771,
+  "currentFlowCfs": 3789,
   "forecastCheckpoints": [
     {
       "label": "Now",
-      "timestamp": 1797701457822,
-      "flowCfs": 3771
+      "timestamp": 1797713780370,
+      "flowCfs": 3789
     },
     {
       "label": "+1h",
-      "timestamp": 1797705000000,
-      "flowCfs": 3817
+      "timestamp": 1797717600000,
+      "flowCfs": 3860
     },
     {
       "label": "+2h",
-      "timestamp": 1797708600000,
-      "flowCfs": 3828
+      "timestamp": 1797721200000,
+      "flowCfs": 3940
     },
     {
       "label": "+4h",
-      "timestamp": 1797715800000,
-      "flowCfs": 3747
+      "timestamp": 1797728400000,
+      "flowCfs": 3708
     },
     {
       "label": "+8h",
-      "timestamp": 1797730200000,
-      "flowCfs": 3947
+      "timestamp": 1797742800000,
+      "flowCfs": 3769
     }
   ],
   "forecastPoints": [
-    {
-      "timestamp": 1797654600000,
-      "flowCfs": 3844
-    },
-    {
-      "timestamp": 1797655500000,
-      "flowCfs": 3780
-    },
-    {
-      "timestamp": 1797656400000,
-      "flowCfs": 3758
-    },
-    {
-      "timestamp": 1797657300000,
-      "flowCfs": 3828
-    },
-    {
-      "timestamp": 1797658200000,
-      "flowCfs": 3827
-    },
-    {
-      "timestamp": 1797659100000,
-      "flowCfs": 3985
-    },
-    {
-      "timestamp": 1797660000000,
-      "flowCfs": 4031
-    },
-    {
-      "timestamp": 1797660900000,
-      "flowCfs": 3811
-    },
-    {
-      "timestamp": 1797661800000,
-      "flowCfs": 3923
-    },
-    {
-      "timestamp": 1797662700000,
-      "flowCfs": 3771
-    },
-    {
-      "timestamp": 1797663600000,
-      "flowCfs": 3718
-    },
-    {
-      "timestamp": 1797664500000,
-      "flowCfs": 3759
-    },
-    {
-      "timestamp": 1797665400000,
-      "flowCfs": 4045
-    },
     {
       "timestamp": 1797666300000,
       "flowCfs": 3729
@@ -423,6 +371,58 @@
     {
       "timestamp": 1797741000000,
       "flowCfs": 3716
+    },
+    {
+      "timestamp": 1797741900000,
+      "flowCfs": 3731
+    },
+    {
+      "timestamp": 1797742800000,
+      "flowCfs": 3769
+    },
+    {
+      "timestamp": 1797743700000,
+      "flowCfs": 3816
+    },
+    {
+      "timestamp": 1797744600000,
+      "flowCfs": 3745
+    },
+    {
+      "timestamp": 1797745500000,
+      "flowCfs": 3910
+    },
+    {
+      "timestamp": 1797746400000,
+      "flowCfs": 3839
+    },
+    {
+      "timestamp": 1797747300000,
+      "flowCfs": 3860
+    },
+    {
+      "timestamp": 1797748200000,
+      "flowCfs": 3991
+    },
+    {
+      "timestamp": 1797749100000,
+      "flowCfs": 3966
+    },
+    {
+      "timestamp": 1797750000000,
+      "flowCfs": 3909
+    },
+    {
+      "timestamp": 1797750900000,
+      "flowCfs": 4069
+    },
+    {
+      "timestamp": 1797751800000,
+      "flowCfs": 3720
+    },
+    {
+      "timestamp": 1797752700000,
+      "flowCfs": 3800
     }
   ]
 }
