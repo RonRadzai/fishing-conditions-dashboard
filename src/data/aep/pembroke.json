@@ -3,163 +3,39 @@
   "location": "Pembroke",
   "sourceUrl": "https://www.aep.com/recreation/hydro/pembroke/",
   "sourceEndpoint": "https://aepcom-api.aep.com/api/hydro/forecast?location=Pembroke",
-  "generatedAt": "2026-12-25T08:39:43Z",
-  "lastUpdated": "2026-12-25T03:30:00",
-  "currentDateTime": 1798187983961,
+  "generatedAt": "2026-12-25T16:17:42Z",
+  "lastUpdated": "2026-12-25T11:15:00",
+  "currentDateTime": 1798215462874,
   "waterReleasedHoursOffset": 14.5,
-  "currentFlowCfs": 13874,
+  "currentFlowCfs": 18502,
   "forecastCheckpoints": [
     {
       "label": "Now",
-      "timestamp": 1798187983961,
-      "flowCfs": 13874
+      "timestamp": 1798215462874,
+      "flowCfs": 18502
     },
     {
       "label": "+1h",
-      "timestamp": 1798191900000,
-      "flowCfs": 13869
+      "timestamp": 1798218900000,
+      "flowCfs": 18499
     },
     {
       "label": "+2h",
-      "timestamp": 1798195500000,
-      "flowCfs": 14515
+      "timestamp": 1798222500000,
+      "flowCfs": 18534
     },
     {
       "label": "+4h",
-      "timestamp": 1798202700000,
-      "flowCfs": 14496
+      "timestamp": 1798229700000,
+      "flowCfs": 18483
     },
     {
       "label": "+8h",
-      "timestamp": 1798217100000,
-      "flowCfs": 18522
+      "timestamp": 1798244100000,
+      "flowCfs": 16283
     }
   ],
   "forecastPoints": [
-    {
-      "timestamp": 1798153200000,
-      "flowCfs": 14565
-    },
-    {
-      "timestamp": 1798154100000,
-      "flowCfs": 14562
-    },
-    {
-      "timestamp": 1798155000000,
-      "flowCfs": 14573
-    },
-    {
-      "timestamp": 1798155900000,
-      "flowCfs": 14567
-    },
-    {
-      "timestamp": 1798156800000,
-      "flowCfs": 14527
-    },
-    {
-      "timestamp": 1798157700000,
-      "flowCfs": 14588
-    },
-    {
-      "timestamp": 1798158600000,
-      "flowCfs": 14580
-    },
-    {
-      "timestamp": 1798159500000,
-      "flowCfs": 14510
-    },
-    {
-      "timestamp": 1798160400000,
-      "flowCfs": 14533
-    },
-    {
-      "timestamp": 1798161300000,
-      "flowCfs": 14527
-    },
-    {
-      "timestamp": 1798162200000,
-      "flowCfs": 14412
-    },
-    {
-      "timestamp": 1798163100000,
-      "flowCfs": 14515
-    },
-    {
-      "timestamp": 1798164000000,
-      "flowCfs": 14532
-    },
-    {
-      "timestamp": 1798164900000,
-      "flowCfs": 14546
-    },
-    {
-      "timestamp": 1798165800000,
-      "flowCfs": 14578
-    },
-    {
-      "timestamp": 1798166700000,
-      "flowCfs": 14552
-    },
-    {
-      "timestamp": 1798167600000,
-      "flowCfs": 14545
-    },
-    {
-      "timestamp": 1798168500000,
-      "flowCfs": 14569
-    },
-    {
-      "timestamp": 1798169400000,
-      "flowCfs": 14579
-    },
-    {
-      "timestamp": 1798170300000,
-      "flowCfs": 14562
-    },
-    {
-      "timestamp": 1798171200000,
-      "flowCfs": 14537
-    },
-    {
-      "timestamp": 1798172100000,
-      "flowCfs": 14533
-    },
-    {
-      "timestamp": 1798173000000,
-      "flowCfs": 14547
-    },
-    {
-      "timestamp": 1798173900000,
-      "flowCfs": 14532
-    },
-    {
-      "timestamp": 1798174800000,
-      "flowCfs": 14470
-    },
-    {
-      "timestamp": 1798175700000,
-      "flowCfs": 14531
-    },
-    {
-      "timestamp": 1798176600000,
-      "flowCfs": 14563
-    },
-    {
-      "timestamp": 1798177500000,
-      "flowCfs": 14592
-    },
-    {
-      "timestamp": 1798178400000,
-      "flowCfs": 14558
-    },
-    {
-      "timestamp": 1798179300000,
-      "flowCfs": 14588
-    },
-    {
-      "timestamp": 1798180200000,
-      "flowCfs": 14484
-    },
     {
       "timestamp": 1798181100000,
       "flowCfs": 14399
@@ -423,6 +299,130 @@
     {
       "timestamp": 1798239600000,
       "flowCfs": 18251
+    },
+    {
+      "timestamp": 1798240500000,
+      "flowCfs": 16278
+    },
+    {
+      "timestamp": 1798241400000,
+      "flowCfs": 16304
+    },
+    {
+      "timestamp": 1798242300000,
+      "flowCfs": 18204
+    },
+    {
+      "timestamp": 1798243200000,
+      "flowCfs": 18249
+    },
+    {
+      "timestamp": 1798244100000,
+      "flowCfs": 16283
+    },
+    {
+      "timestamp": 1798245000000,
+      "flowCfs": 16277
+    },
+    {
+      "timestamp": 1798245900000,
+      "flowCfs": 16337
+    },
+    {
+      "timestamp": 1798246800000,
+      "flowCfs": 16295
+    },
+    {
+      "timestamp": 1798247700000,
+      "flowCfs": 16247
+    },
+    {
+      "timestamp": 1798248600000,
+      "flowCfs": 14805
+    },
+    {
+      "timestamp": 1798249500000,
+      "flowCfs": 14804
+    },
+    {
+      "timestamp": 1798250400000,
+      "flowCfs": 14814
+    },
+    {
+      "timestamp": 1798251300000,
+      "flowCfs": 14802
+    },
+    {
+      "timestamp": 1798252200000,
+      "flowCfs": 14807
+    },
+    {
+      "timestamp": 1798253100000,
+      "flowCfs": 14815
+    },
+    {
+      "timestamp": 1798254000000,
+      "flowCfs": 15656
+    },
+    {
+      "timestamp": 1798254900000,
+      "flowCfs": 11795
+    },
+    {
+      "timestamp": 1798255800000,
+      "flowCfs": 11819
+    },
+    {
+      "timestamp": 1798256700000,
+      "flowCfs": 11833
+    },
+    {
+      "timestamp": 1798257600000,
+      "flowCfs": 11824
+    },
+    {
+      "timestamp": 1798258500000,
+      "flowCfs": 11808
+    },
+    {
+      "timestamp": 1798259400000,
+      "flowCfs": 11755
+    },
+    {
+      "timestamp": 1798260300000,
+      "flowCfs": 11754
+    },
+    {
+      "timestamp": 1798261200000,
+      "flowCfs": 11754
+    },
+    {
+      "timestamp": 1798262100000,
+      "flowCfs": 11707
+    },
+    {
+      "timestamp": 1798263000000,
+      "flowCfs": 11852
+    },
+    {
+      "timestamp": 1798263900000,
+      "flowCfs": 11807
+    },
+    {
+      "timestamp": 1798264800000,
+      "flowCfs": 11846
+    },
+    {
+      "timestamp": 1798265700000,
+      "flowCfs": 11841
+    },
+    {
+      "timestamp": 1798266600000,
+      "flowCfs": 11829
+    },
+    {
+      "timestamp": 1798267500000,
+      "flowCfs": 11825
     }
   ]
 }
