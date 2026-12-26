@@ -3,107 +3,39 @@
   "location": "Pembroke",
   "sourceUrl": "https://www.aep.com/recreation/hydro/pembroke/",
   "sourceEndpoint": "https://aepcom-api.aep.com/api/hydro/forecast?location=Pembroke",
-  "generatedAt": "2026-12-25T21:26:56Z",
-  "lastUpdated": "2026-12-25T16:15:00",
-  "currentDateTime": 1798234016413,
+  "generatedAt": "2026-12-26T01:31:14Z",
+  "lastUpdated": "2026-12-25T20:30:00",
+  "currentDateTime": 1798248674398,
   "waterReleasedHoursOffset": 14.5,
-  "currentFlowCfs": 18505,
+  "currentFlowCfs": 14805,
   "forecastCheckpoints": [
     {
       "label": "Now",
-      "timestamp": 1798234016413,
-      "flowCfs": 18505
-    },
-    {
-      "label": "+1h",
-      "timestamp": 1798237800000,
-      "flowCfs": 16288
-    },
-    {
-      "label": "+2h",
-      "timestamp": 1798241400000,
-      "flowCfs": 16304
-    },
-    {
-      "label": "+4h",
-      "timestamp": 1798248600000,
+      "timestamp": 1798248674398,
       "flowCfs": 14805
     },
     {
-      "label": "+8h",
+      "label": "+1h",
+      "timestamp": 1798252200000,
+      "flowCfs": 14807
+    },
+    {
+      "label": "+2h",
+      "timestamp": 1798255800000,
+      "flowCfs": 11819
+    },
+    {
+      "label": "+4h",
       "timestamp": 1798263000000,
       "flowCfs": 11852
+    },
+    {
+      "label": "+8h",
+      "timestamp": 1798277400000,
+      "flowCfs": 11801
     }
   ],
   "forecastPoints": [
-    {
-      "timestamp": 1798199100000,
-      "flowCfs": 14557
-    },
-    {
-      "timestamp": 1798200000000,
-      "flowCfs": 14545
-    },
-    {
-      "timestamp": 1798200900000,
-      "flowCfs": 14540
-    },
-    {
-      "timestamp": 1798201800000,
-      "flowCfs": 14517
-    },
-    {
-      "timestamp": 1798202700000,
-      "flowCfs": 14496
-    },
-    {
-      "timestamp": 1798203600000,
-      "flowCfs": 14498
-    },
-    {
-      "timestamp": 1798204500000,
-      "flowCfs": 14519
-    },
-    {
-      "timestamp": 1798205400000,
-      "flowCfs": 14504
-    },
-    {
-      "timestamp": 1798206300000,
-      "flowCfs": 14525
-    },
-    {
-      "timestamp": 1798207200000,
-      "flowCfs": 14511
-    },
-    {
-      "timestamp": 1798208100000,
-      "flowCfs": 14507
-    },
-    {
-      "timestamp": 1798209000000,
-      "flowCfs": 14525
-    },
-    {
-      "timestamp": 1798209900000,
-      "flowCfs": 18498
-    },
-    {
-      "timestamp": 1798210800000,
-      "flowCfs": 18529
-    },
-    {
-      "timestamp": 1798211700000,
-      "flowCfs": 18509
-    },
-    {
-      "timestamp": 1798212600000,
-      "flowCfs": 18504
-    },
-    {
-      "timestamp": 1798213500000,
-      "flowCfs": 18534
-    },
     {
       "timestamp": 1798214400000,
       "flowCfs": 18524
@@ -423,6 +355,74 @@
     {
       "timestamp": 1798285500000,
       "flowCfs": 11856
+    },
+    {
+      "timestamp": 1798286400000,
+      "flowCfs": 11831
+    },
+    {
+      "timestamp": 1798287300000,
+      "flowCfs": 11788
+    },
+    {
+      "timestamp": 1798288200000,
+      "flowCfs": 11768
+    },
+    {
+      "timestamp": 1798289100000,
+      "flowCfs": 11792
+    },
+    {
+      "timestamp": 1798290000000,
+      "flowCfs": 11827
+    },
+    {
+      "timestamp": 1798290900000,
+      "flowCfs": 11791
+    },
+    {
+      "timestamp": 1798291800000,
+      "flowCfs": 11856
+    },
+    {
+      "timestamp": 1798292700000,
+      "flowCfs": 11860
+    },
+    {
+      "timestamp": 1798293600000,
+      "flowCfs": 11787
+    },
+    {
+      "timestamp": 1798294500000,
+      "flowCfs": 11779
+    },
+    {
+      "timestamp": 1798295400000,
+      "flowCfs": 11829
+    },
+    {
+      "timestamp": 1798296300000,
+      "flowCfs": 11811
+    },
+    {
+      "timestamp": 1798297200000,
+      "flowCfs": 11829
+    },
+    {
+      "timestamp": 1798298100000,
+      "flowCfs": 11777
+    },
+    {
+      "timestamp": 1798299000000,
+      "flowCfs": 11846
+    },
+    {
+      "timestamp": 1798299900000,
+      "flowCfs": 11831
+    },
+    {
+      "timestamp": 1798300800000,
+      "flowCfs": 11830
     }
   ]
 }
