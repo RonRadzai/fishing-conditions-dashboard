@@ -3,111 +3,39 @@
   "location": "McCoyFalls",
   "sourceUrl": "https://www.aep.com/recreation/hydro/mccoyfalls/",
   "sourceEndpoint": "https://aepcom-api.aep.com/api/hydro/forecast?location=McCoyFalls",
-  "generatedAt": "2026-12-27T16:49:26Z",
-  "lastUpdated": "2026-12-27T11:45:00",
-  "currentDateTime": 1798390166326,
+  "generatedAt": "2026-12-27T21:15:43Z",
+  "lastUpdated": "2026-12-27T16:15:00",
+  "currentDateTime": 1798406143512,
   "waterReleasedHoursOffset": 11,
-  "currentFlowCfs": 6974,
+  "currentFlowCfs": 6739,
   "forecastCheckpoints": [
     {
       "label": "Now",
-      "timestamp": 1798390166326,
-      "flowCfs": 6974
+      "timestamp": 1798406143512,
+      "flowCfs": 6739
     },
     {
       "label": "+1h",
-      "timestamp": 1798393500000,
-      "flowCfs": 6825
+      "timestamp": 1798409700000,
+      "flowCfs": 6161
     },
     {
       "label": "+2h",
-      "timestamp": 1798397100000,
-      "flowCfs": 6831
+      "timestamp": 1798413300000,
+      "flowCfs": 6129
     },
     {
       "label": "+4h",
-      "timestamp": 1798404300000,
-      "flowCfs": 6997
+      "timestamp": 1798420500000,
+      "flowCfs": 6352
     },
     {
       "label": "+8h",
-      "timestamp": 1798418700000,
-      "flowCfs": 6121
+      "timestamp": 1798434900000,
+      "flowCfs": 6953
     }
   ],
   "forecastPoints": [
-    {
-      "timestamp": 1798343100000,
-      "flowCfs": 7729
-    },
-    {
-      "timestamp": 1798344000000,
-      "flowCfs": 7633
-    },
-    {
-      "timestamp": 1798344900000,
-      "flowCfs": 7619
-    },
-    {
-      "timestamp": 1798345800000,
-      "flowCfs": 7597
-    },
-    {
-      "timestamp": 1798346700000,
-      "flowCfs": 7711
-    },
-    {
-      "timestamp": 1798347600000,
-      "flowCfs": 7673
-    },
-    {
-      "timestamp": 1798348500000,
-      "flowCfs": 7660
-    },
-    {
-      "timestamp": 1798349400000,
-      "flowCfs": 7678
-    },
-    {
-      "timestamp": 1798350300000,
-      "flowCfs": 7666
-    },
-    {
-      "timestamp": 1798351200000,
-      "flowCfs": 7695
-    },
-    {
-      "timestamp": 1798352100000,
-      "flowCfs": 7694
-    },
-    {
-      "timestamp": 1798353000000,
-      "flowCfs": 7690
-    },
-    {
-      "timestamp": 1798353900000,
-      "flowCfs": 7691
-    },
-    {
-      "timestamp": 1798354800000,
-      "flowCfs": 7728
-    },
-    {
-      "timestamp": 1798355700000,
-      "flowCfs": 7672
-    },
-    {
-      "timestamp": 1798356600000,
-      "flowCfs": 7699
-    },
-    {
-      "timestamp": 1798357500000,
-      "flowCfs": 7714
-    },
-    {
-      "timestamp": 1798358400000,
-      "flowCfs": 6946
-    },
     {
       "timestamp": 1798359300000,
       "flowCfs": 6916
@@ -423,6 +351,78 @@
     {
       "timestamp": 1798429500000,
       "flowCfs": 6126
+    },
+    {
+      "timestamp": 1798430400000,
+      "flowCfs": 6089
+    },
+    {
+      "timestamp": 1798431300000,
+      "flowCfs": 6051
+    },
+    {
+      "timestamp": 1798432200000,
+      "flowCfs": 6147
+    },
+    {
+      "timestamp": 1798433100000,
+      "flowCfs": 6015
+    },
+    {
+      "timestamp": 1798434000000,
+      "flowCfs": 5975
+    },
+    {
+      "timestamp": 1798434900000,
+      "flowCfs": 6953
+    },
+    {
+      "timestamp": 1798435800000,
+      "flowCfs": 6925
+    },
+    {
+      "timestamp": 1798436700000,
+      "flowCfs": 6865
+    },
+    {
+      "timestamp": 1798437600000,
+      "flowCfs": 6814
+    },
+    {
+      "timestamp": 1798438500000,
+      "flowCfs": 6871
+    },
+    {
+      "timestamp": 1798439400000,
+      "flowCfs": 6760
+    },
+    {
+      "timestamp": 1798440300000,
+      "flowCfs": 6784
+    },
+    {
+      "timestamp": 1798441200000,
+      "flowCfs": 6807
+    },
+    {
+      "timestamp": 1798442100000,
+      "flowCfs": 6762
+    },
+    {
+      "timestamp": 1798443000000,
+      "flowCfs": 7154
+    },
+    {
+      "timestamp": 1798443900000,
+      "flowCfs": 6921
+    },
+    {
+      "timestamp": 1798444800000,
+      "flowCfs": 6798
+    },
+    {
+      "timestamp": 1798445700000,
+      "flowCfs": 6898
     }
   ]
 }
