@@ -3,115 +3,39 @@
   "location": "WhitethorneLaunch",
   "sourceUrl": "https://www.aep.com/recreation/hydro/whitethornelaunch/",
   "sourceEndpoint": "https://aepcom-api.aep.com/api/hydro/forecast?location=WhitethorneLaunch",
-  "generatedAt": "2026-12-31T22:29:22Z",
-  "lastUpdated": "2026-12-31T17:15:00",
-  "currentDateTime": 1798756162240,
+  "generatedAt": "2027-01-01T03:07:35Z",
+  "lastUpdated": "2026-12-31T22:00:00",
+  "currentDateTime": 1798772855606,
   "waterReleasedHoursOffset": 8,
-  "currentFlowCfs": 3789,
+  "currentFlowCfs": 3653,
   "forecastCheckpoints": [
     {
       "label": "Now",
-      "timestamp": 1798756162240,
-      "flowCfs": 3789
+      "timestamp": 1798772855606,
+      "flowCfs": 3653
     },
     {
       "label": "+1h",
-      "timestamp": 1798759800000,
-      "flowCfs": 3540
+      "timestamp": 1798776900000,
+      "flowCfs": 3761
     },
     {
       "label": "+2h",
-      "timestamp": 1798763400000,
-      "flowCfs": 3684
+      "timestamp": 1798780500000,
+      "flowCfs": 3677
     },
     {
       "label": "+4h",
-      "timestamp": 1798770600000,
-      "flowCfs": 3718
+      "timestamp": 1798787700000,
+      "flowCfs": 3655
     },
     {
       "label": "+8h",
-      "timestamp": 1798784100000,
-      "flowCfs": 3666
+      "timestamp": 1798801200000,
+      "flowCfs": 3789
     }
   ],
   "forecastPoints": [
-    {
-      "timestamp": 1798697700000,
-      "flowCfs": 5986
-    },
-    {
-      "timestamp": 1798698600000,
-      "flowCfs": 3967
-    },
-    {
-      "timestamp": 1798699500000,
-      "flowCfs": 3957
-    },
-    {
-      "timestamp": 1798700400000,
-      "flowCfs": 3529
-    },
-    {
-      "timestamp": 1798701300000,
-      "flowCfs": 5740
-    },
-    {
-      "timestamp": 1798702200000,
-      "flowCfs": 3697
-    },
-    {
-      "timestamp": 1798703100000,
-      "flowCfs": 3702
-    },
-    {
-      "timestamp": 1798704000000,
-      "flowCfs": 3670
-    },
-    {
-      "timestamp": 1798704900000,
-      "flowCfs": 5705
-    },
-    {
-      "timestamp": 1798705800000,
-      "flowCfs": 3989
-    },
-    {
-      "timestamp": 1798706700000,
-      "flowCfs": 3891
-    },
-    {
-      "timestamp": 1798707600000,
-      "flowCfs": 3743
-    },
-    {
-      "timestamp": 1798708500000,
-      "flowCfs": 5771
-    },
-    {
-      "timestamp": 1798709400000,
-      "flowCfs": 3751
-    },
-    {
-      "timestamp": 1798710300000,
-      "flowCfs": 3780
-    },
-    {
-      "timestamp": 1798711200000,
-      "flowCfs": 3671
-    },
-    {
-      "timestamp": 1798712100000,
-      "flowCfs": 5807
-    },
-    {
-      "timestamp": 1798713000000,
-      "flowCfs": 3712
-    },
-    {
-      "timestamp": 1798713900000,
-      "flowCfs": 3823
-    },
     {
       "timestamp": 1798714800000,
       "flowCfs": 3781
@@ -423,6 +347,82 @@
     {
       "timestamp": 1798784100000,
       "flowCfs": 3666
+    },
+    {
+      "timestamp": 1798785000000,
+      "flowCfs": 3604
+    },
+    {
+      "timestamp": 1798785900000,
+      "flowCfs": 3740
+    },
+    {
+      "timestamp": 1798786800000,
+      "flowCfs": 3537
+    },
+    {
+      "timestamp": 1798787700000,
+      "flowCfs": 3655
+    },
+    {
+      "timestamp": 1798788600000,
+      "flowCfs": 3704
+    },
+    {
+      "timestamp": 1798789500000,
+      "flowCfs": 3718
+    },
+    {
+      "timestamp": 1798790400000,
+      "flowCfs": 3740
+    },
+    {
+      "timestamp": 1798791300000,
+      "flowCfs": 3739
+    },
+    {
+      "timestamp": 1798792200000,
+      "flowCfs": 3681
+    },
+    {
+      "timestamp": 1798793100000,
+      "flowCfs": 3761
+    },
+    {
+      "timestamp": 1798794000000,
+      "flowCfs": 3930
+    },
+    {
+      "timestamp": 1798794900000,
+      "flowCfs": 3709
+    },
+    {
+      "timestamp": 1798795800000,
+      "flowCfs": 3713
+    },
+    {
+      "timestamp": 1798796700000,
+      "flowCfs": 3750
+    },
+    {
+      "timestamp": 1798797600000,
+      "flowCfs": 4004
+    },
+    {
+      "timestamp": 1798798500000,
+      "flowCfs": 3911
+    },
+    {
+      "timestamp": 1798799400000,
+      "flowCfs": 3895
+    },
+    {
+      "timestamp": 1798800300000,
+      "flowCfs": 3880
+    },
+    {
+      "timestamp": 1798801200000,
+      "flowCfs": 3789
     }
   ]
 }
